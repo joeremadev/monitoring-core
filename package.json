@@ -1,0 +1,23 @@
+{
+  "name": "@joeremadev/monitoring-core",
+  "version": "1.0.0",
+  "description": "Reglas compartidas del panel de monitoreo (umbrales, etiquetas y estados)",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "UNLICENSED"
+}
